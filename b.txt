@@ -1,0 +1,1 @@
+After my first git file is created, i decided to go on ahead to add this note. Also to switch between the main and new branch, use this command git checkout main for the main and git checkout fiscal for the fiscal branch
